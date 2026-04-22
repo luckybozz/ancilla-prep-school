@@ -1,0 +1,44 @@
+backend:
+  name: github
+  repo: YOUR-USERNAME/ancilla-school
+  branch: main
+
+media_folder: "assets"
+public_folder: "/assets"
+
+collections:
+  - name: "gallery"
+    label: "Gallery"
+    folder: "content/gallery"
+    create: true
+    fields:
+      - { label: "Title", name: "title", widget: "string" }
+      - { label: "Image", name: "image", widget: "image" }
+      - { label: "Caption", name: "caption", widget: "text" }
+
+  - name: "events"
+    label: "Events"
+    folder: "content/events"
+    create: true
+    fields:
+      - { label: "Title", name: "title", widget: "string" }
+      - { label: "Image", name: "image", widget: "image" }
+      - { label: "Description", name: "body", widget: "text" }
+
+  - name: "pages"
+    label: "Pages"
+    files:
+      - file: "content/home.json"
+        label: "Homepage"
+        name: "home"
+        fields:
+          - { label: "Title", name: "title", widget: "string" }
+          - { label: "Description", name: "description", widget: "text" }
+
+      - file: "content/headmistress.json"
+        label: "Headmistress"
+        name: "headmistress"
+        fields:
+          - { label: "Name", name: "name", widget: "string" }
+          - { label: "Message", name: "message", widget: "text" }
+          - { label: "Photo", name: "photo", widget: "image" }
